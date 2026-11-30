@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this research artifact, please cite it as below."
+title: "Cost-Aware Information Acquisition for Certifiably Robust Multi-Criteria Decisions"
+authors:
+  - family-names: Gusai
+    given-names: Sunilgar
+    orcid: "https://orcid.org/0009-0004-0739-4812"
+version: "1.0.0"
+date-released: 2026-11-30

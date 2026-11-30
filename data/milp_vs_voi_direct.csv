@@ -1,0 +1,4 @@
+budget,milp_certified,voi_certified,both_certify,only_voi_certify,only_milp_certify,exact_mcnemar_p_unadjusted,mean_paired_voi_minus_milp_cost,bootstrap95_paired_cost_lo,bootstrap95_paired_cost_hi,voi_cheaper_both,milp_cheaper_both,tied_both
+12.0,15,15,15,0,0,1.0,0.267,0.0,0.8,0,1,14
+24.0,20,22,20,2,0,0.5,0.1,-0.2,0.55,2,1,17
+unlimited,31,31,31,0,0,1.0,-0.484,-1.484,0.323,5,2,24

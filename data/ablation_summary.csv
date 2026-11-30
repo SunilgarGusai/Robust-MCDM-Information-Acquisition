@@ -1,0 +1,7 @@
+budget,base_policy,n,certified,baseline_mean_all_cost,guarded_mean_all_cost,mean_saved_all,mean_saved_failed,failures_truncated
+12.0,active,50,14,8.98,3.34,5.64,7.833,34
+12.0,voi_gap,50,15,9.16,3.24,5.92,8.457,34
+24.0,active,50,17,17.14,9.48,7.66,11.606,32
+24.0,voi_gap,50,22,16.78,8.94,7.84,14.0,27
+unlimited,active,50,31,42.76,27.54,15.22,40.053,18
+unlimited,voi_gap,50,31,39.6,17.96,21.64,56.947,19
